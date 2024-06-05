@@ -1,7 +1,3 @@
-Welcome to the HAMSAFE Knowledge Hub, a comprehensive resource for Amateur Operators. Our group has just begun to provide information here. Please check back at a later time for more useful information. 
-
-# Dealing with Phishing Attacks
-
 Phishing attacks are attempts by hackers to trick you into giving out personal 
 information such as your bank account numbers, passwords and credit card numbers.
 
